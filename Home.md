@@ -8,8 +8,7 @@ básica (operativa), priorizando flujos críticos.
 
 Suposiciones clave: Operación en un solo punto de venta (monosede) inicialmente. - Catálogo de
 productos y clientes existente (importación CSV/Excel en lote mínima viable). - Facturación local
-(comprobante interno) en esta fase; integración fiscal/DIAN u homólogo se difiere a Fase 2+.
-- Conectividad intermitente tolerable; la app debe ser usable en un equipo de bajo costo (portátil/miniPC) y escalable a un servidor simple.
+(comprobante interno) en esta fase; integración fiscal/DIAN u homólogo se difiere a Fase 2+. Conectividad intermitente tolerable; la app debe ser usable en un equipo de bajo costo (portátil/miniPC) y escalable a un servidor simple.
 
 Fuera de alcance (Fase 1): Integración con pasarela de pagos, e‑commerce y logística externa. -
 Integración contable/ERP formal y emisión de factura electrónica regulatoria (se documenta la
