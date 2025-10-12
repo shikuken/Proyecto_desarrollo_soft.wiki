@@ -36,3 +36,11 @@ Criterio: Validación en tiempo real de stock; bloqueo si no hay existencias suf
 **[RF-12] Emisión de comprobante imprimible/PDF con datos de la operación; no fiscal en esta**
 **fase.**
 
+**[RF-13] Bitácora de eventos por entidad (cliente, producto, inventario, venta): creación, edición,**
+**confirmación, anulación, importaciones.**
+
+**[RF-14] Historial por cliente: listado de transacciones, totales, productos más comprados,**
+**frecuencia.**
+
+**[RF-15] Trazabilidad por producto: movimientos de inventario, ventas asociadas, rotación (días**
+**de inventario, ventas por periodo).**
