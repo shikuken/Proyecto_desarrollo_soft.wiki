@@ -19,3 +19,20 @@ importación atómica por lote.
 
 **[RF-05] Entradas y salidas de inventario (compra, ajuste, venta), con motivo y usuario que**
 **ejecuta la operación.**
+
+**[RF-08] Carrito de venta: seleccionar cliente, productos, cantidades, precio unitario calculado,**
+**descuentos simples por línea o totales.**
+Criterio: Validación en tiempo real de stock; bloqueo si no hay existencias suficientes.
+
+**[RF-09] Confirmación de venta: al confirmar, descarga de inventario y generación de**
+**comprobante con numeración interna**.
+
+**[RF-10] Cancelación/Anulación de venta con motivo, restaurando stock (según política**
+**temporal configurable).**
+
+**[RF-11] Registro de pagos (contado vs. crédito simple): monto, método (efectivo/transferencia/**
+**otro), saldo del documento.**
+
+**[RF-12] Emisión de comprobante imprimible/PDF con datos de la operación; no fiscal en esta**
+**fase.**
+
