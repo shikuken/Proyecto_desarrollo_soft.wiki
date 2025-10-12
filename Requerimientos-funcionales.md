@@ -45,12 +45,19 @@ Criterio: Validación en tiempo real de stock; bloqueo si no hay existencias suf
 **[RF-15] Trazabilidad por producto: movimientos de inventario, ventas asociadas, rotación (días**
 **de inventario, ventas por periodo).**
 
-[RF-16] Ventas totales por rango de fechas, por cliente y por producto.
+**[RF-16] Ventas totales por rango de fechas, por cliente y por producto.**
 
-[RF-17] Rotación de inventario: ventas/costo promedio, días de cobertura (stock actual /
-consumo promedio diario).
+**[RF-17] Rotación de inventario: ventas/costo promedio, días de cobertura (stock actual /**
+**consumo promedio diario).**
 
-[RF-18] Rendimiento comercial: top clientes, top productos, margen bruto estimado (precio −
-costo); filtros por periodo.
+**[RF-18] Rendimiento comercial: top clientes, top productos, margen bruto estimado (precio −**
+**costo); filtros por periodo.**
 
-[RF-19] Exportación de reportes a CSV/Excel.
+**[RF-19] Exportación de reportes a CSV/Excel.**
+
+**[RF-20] Usuarios y roles básicos (Administrador, Operador de ventas, Analista). Permisos por**
+**módulo/acción.**
+
+**[RF-21] Parametrizaciones: numeraciones internas, políticas de anulación, umbrales de stock,**
+**moneda.**
+
