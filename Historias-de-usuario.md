@@ -1,4 +1,4 @@
-** Catálogos**
+**Catálogos**
 **HU-01 – Crear clientes**
 Como Operador, quiero registrar clientes con datos mínimos, para usarlos en ventas y
 seguimiento.
