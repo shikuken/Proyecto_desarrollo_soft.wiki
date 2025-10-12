@@ -13,3 +13,9 @@ Criterio: No se permite eliminar si existe historial de ventas; solo desactivar.
 **previa.**
 Criterio: Reporte de pre‑validación (registros válidos, inválidos, motivo de error) y operación de
 importación atómica por lote.
+
+**[RF-04] Registro de existencias iniciales por producto (fecha, lote opcional, cantidad, costo**
+**unitario base).**
+
+**[RF-05] Entradas y salidas de inventario (compra, ajuste, venta), con motivo y usuario que**
+**ejecuta la operación.**
