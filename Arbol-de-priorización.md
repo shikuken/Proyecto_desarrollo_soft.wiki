@@ -1,4 +1,4 @@
-## Arbol de priorizacion de atributos
+
 
 ```mermaid
 graph TD
