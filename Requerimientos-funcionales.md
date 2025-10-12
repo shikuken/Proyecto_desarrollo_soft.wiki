@@ -1,4 +1,3 @@
-## Requisitos Funcionales.
 
 **[RF-01] Crear/editar/eliminar clientes con campos mínimos: NIT/ID, nombre/razón social,**
 **contacto, email, teléfono, dirección, estado (activo/inactivo).**
