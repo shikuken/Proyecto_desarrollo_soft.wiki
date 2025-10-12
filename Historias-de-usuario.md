@@ -20,7 +20,8 @@ HU-03 – Crear productos
 CA: SKU único; no permitir eliminación si hubo ventas; permitir desactivar.
 Prioridad: Must | RF: RF-02
 
-– Inventario
+–- Inventario
+
 HU-04 – Cargar existencias iniciales
 CA: Movimiento de tipo Inicial por producto con costo base.
 Prioridad: Must | RF: RF-04
@@ -29,7 +30,8 @@ HU-05 – Alertas de stock mínimo
 CA: Listado de productos bajo umbral; alerta visible en dashboard.
 Prioridad: Should | RF: RF-07
 
-– Ventas
+–- Ventas
+
 HU-06 – Crear venta con validación de stock
 CA: No permite confirmar si stock insuficiente; reserva temporal hasta confirmar/cancelar.
 Prioridad: Must | RF: RF-06, RF-08, RF-09
@@ -42,7 +44,8 @@ HU-08 – Registrar pagos
 CA: Admite contado o crédito simple; saldo visible.
 Prioridad: Should | RF: RF-11
 
-– Reportes y Trazabilidad
+–- Reportes y Trazabilidad
+
 HU-09 – Historial por cliente
 CA: Filtro por rango de fechas; totales y top productos del cliente.
 Prioridad: Must | RF: RF-14, RF-18
@@ -55,7 +58,8 @@ HU-11 – Trazabilidad por producto
 CA: Ver movimientos e identificación de ventas asociadas.
 Prioridad: Should | RF: RF-15
 
-– Administración
+–- Administración
+
 HU-12 – Roles y permisos básicos
 CA: Operador no puede borrar productos ni exportar reportes; Analista sí exporta;
 Administrador configura parámetros.
