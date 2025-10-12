@@ -32,7 +32,7 @@ Criterio: Validación en tiempo real de stock; bloqueo si no hay existencias suf
 **[RF-11] Registro de pagos (contado vs. crédito simple): monto, método (efectivo/transferencia/**
 **otro), saldo del documento.**
 
-**[RF-12] Emisión de comprobante imprimible/PDF con datos de la operación; no fiscal en esta**
+**[RF-12] Emisión de comprobante imprimible/PDF con datos de la operación**
 **fase.**
 
 **[RF-13] Bitácora de eventos por entidad (cliente, producto, inventario, venta): creación, edición,**
