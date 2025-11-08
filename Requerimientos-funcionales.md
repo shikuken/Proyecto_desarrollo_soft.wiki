@@ -35,5 +35,5 @@ Criterio: Validación en tiempo real de stock; bloqueo si no hay existencias suf
 **[RF-11] Rotación de inventario: ventas/costo promedio, días de cobertura (stock actual /**
 **consumo promedio diario).**
 
-**[RF-12] Usuarios y roles básicos (Administrador, Operador de ventas, Analista).
+**[RF-12] Usuarios y roles básicos (Administrador, Operador de ventas, Analista)/**.
 
