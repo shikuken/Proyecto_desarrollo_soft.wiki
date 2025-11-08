@@ -9,9 +9,6 @@ ventas nuevas sin borrar histórico.
 Criterio: No se permite eliminar si existe historial de ventas; solo desactivar.
 
 **[RF-03] Importación CSV/Excel de clientes y productos con mapeo de columnas y validación**
-**previa.**
-Criterio: Reporte de pre‑validación (registros válidos, inválidos, motivo de error) y operación de
-importación atómica por lote.
 
 **[RF-04] Registro de existencias iniciales por producto (fecha, lote opcional, cantidad, costo**
 **unitario base).**
@@ -35,9 +32,6 @@ Criterio: Validación en tiempo real de stock; bloqueo si no hay existencias suf
 **[RF-12] Emisión de comprobante imprimible/PDF con datos de la operación**
 **fase.**
 
-**[RF-13] Bitácora de eventos por entidad (cliente, producto, inventario, venta): creación, edición,**
-**confirmación, anulación, importaciones.**
-
 **[RF-14] Historial por cliente: listado de transacciones, totales, productos más comprados,**
 **frecuencia.**
 
@@ -49,14 +43,7 @@ Criterio: Validación en tiempo real de stock; bloqueo si no hay existencias suf
 **[RF-17] Rotación de inventario: ventas/costo promedio, días de cobertura (stock actual /**
 **consumo promedio diario).**
 
-**[RF-18] Rendimiento comercial: top clientes, top productos, margen bruto estimado (precio −**
-**costo); filtros por periodo.**
-
 **[RF-19] Exportación de reportes a CSV/Excel.**
 
-**[RF-20] Usuarios y roles básicos (Administrador, Operador de ventas, Analista). Permisos por**
-**módulo/acción.**
-
-**[RF-21] Parametrizaciones: numeraciones internas, políticas de anulación, umbrales de stock,**
-**moneda.**
+**[RF-20] Usuarios y roles básicos (Administrador, Operador de ventas, Analista).
 
