@@ -1,9 +1,11 @@
+```mermaid
 flowchart LR
-  A[Cliente/Operador] ---|HTTP/JSON| S[Sistema Ventas e Inventario<br/>(Monolito Express)]
-  B[Analista] ---|HTTP/JSON| S
-  S ---|Archivo .db| DB[(SQLite)]
-  S ---|CSV Import/Export| F[Archivos CSV/Excel]
-  subgraph Entorno
-    S
+  U1[Operador/Vendedor] ---|HTTP/JSON| APP[Sistema Ventas & Inventario<br/>(Monolito Express)]
+  U2[Analista] ---|HTTP/JSON| APP
+  APP ---|Archivo .db| DB[(SQLite)]
+  APP ---|CSV Import/Export| FS[Archivos locales]
+  subgraph Entorno Local
+    APP
     DB
   end
+```
