@@ -8,32 +8,26 @@ ventas nuevas sin borrar histórico.
 **stock mínimo y estado (activo/inactivo).**
 Criterio: No se permite eliminar si existe historial de ventas; solo desactivar.
 
-**[RF-03] Importación CSV/Excel de clientes y productos con mapeo de columnas y validación**
-
-**[RF-04] Registro de existencias iniciales por producto (fecha, lote opcional, cantidad, costo**
+**[RF-03] Registro de existencias iniciales por producto (fecha, lote opcional, cantidad, costo**
 **unitario base).**
 
-**[RF-05] Entradas y salidas de inventario (compra, ajuste, venta), con motivo y usuario que**
+**[RF-04] Entradas y salidas de inventario (compra, ajuste, venta), con motivo y usuario que**
 **ejecuta la operación.**
 
-**[RF-06] Carrito de venta: seleccionar cliente, productos, cantidades, precio unitario calculado,**
-**descuentos simples por línea o totales.**
-Criterio: Validación en tiempo real de stock; bloqueo si no hay existencias suficientes.
-
-**[RF-07] Confirmación de venta: al confirmar, descarga de inventario y generación de**
+**[RF-05] Confirmación de venta: al confirmar, descarga de inventario y generación de**
 **comprobante con numeración interna**.
 
-**[RF-8] Cancelación/Anulación de venta con motivo, restaurando stock (según política**
+**[RF-6] Cancelación/Anulación de venta con motivo, restaurando stock (según política**
 **temporal configurable).**
 
-**[RF-9] Registro de pagos (contado vs. crédito simple): monto, método (efectivo/transferencia/**
+**[RF-10] Registro de pagos (contado vs. crédito simple): monto, método (efectivo/transferencia/**
 **otro), saldo del documento.**
 
-**[RF-10] Historial por cliente: listado de transacciones, totales, productos más comprados,**
+**[RF-11] Historial por cliente: listado de transacciones, totales, productos más comprados,**
 **frecuencia.**
 
-**[RF-11] Rotación de inventario: ventas/costo promedio, días de cobertura (stock actual /**
+**[RF-12] Rotación de inventario: ventas/costo promedio, días de cobertura (stock actual /**
 **consumo promedio diario).**
 
-**[RF-12] Usuarios y roles básicos (Operador de ventas)**.
+**[RF-13] Usuarios y roles básicos (Operador de ventas)**.
 
