@@ -57,10 +57,3 @@ Prioridad: Should | RF: RF-16, RF-19
 HU-11 – Trazabilidad por producto
 CA: Ver movimientos e identificación de ventas asociadas.
 Prioridad: Should | RF: RF-15
-
-–- Administración
-
-HU-12 – Roles y permisos básicos
-CA: Operador no puede borrar productos ni exportar reportes; Analista sí exporta;
-Administrador configura parámetros.
-Prioridad: Must | RF: RF-20, RF-21
