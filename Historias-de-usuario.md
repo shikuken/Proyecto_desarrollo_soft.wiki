@@ -44,16 +44,4 @@ HU-08 – Registrar pagos
 CA: Admite contado o crédito simple; saldo visible.
 Prioridad: Should | RF: RF-11
 
-–- Reportes y Trazabilidad
 
-HU-09 – Historial por cliente
-CA: Filtro por rango de fechas; totales y top productos del cliente.
-Prioridad: Must | RF: RF-14, RF-18
-
-HU-10 – Reporte de ventas por producto
-CA: Exportación CSV; métricas por periodo.
-Prioridad: Should | RF: RF-16, RF-19
-
-HU-11 – Trazabilidad por producto
-CA: Ver movimientos e identificación de ventas asociadas.
-Prioridad: Should | RF: RF-15
