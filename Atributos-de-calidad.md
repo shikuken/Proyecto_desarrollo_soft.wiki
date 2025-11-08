@@ -11,33 +11,19 @@ instalación en < 30 min.
 
 [RNF-04] Disponibilidad: ≥ 99% en horario laboral; reinicio en < 2 min tras falla del proceso.
 
-Seguridad y Datos:
+Seguridad de datos:
 
-[RNF-05] Control de acceso: Autenticación local y autorización por rol. Contraseñas hash + salt
-(p. ej., bcrypt/argon2).
-
-[RNF-06] Integridad: Transacciones ACID para ventas e inventario; no se permite confirmar
-venta si el descuento produce total negativo.
-
-[RNF-07] Auditoría: Toda operación crítica registra usuario, timestamp, entidad, acción,
-payload resumido.
-
-[RNF-08] Respaldo/Restauración: Backup automático diario (archivo comprimido) y
+[RNF-05] Respaldo/Restauración: Backup automático diario (archivo comprimido) y
 restauración documentada en pasos.
 
-[RNF-09] Privacidad: Datos de clientes protegidos; exportaciones requieren permisos de
+[RNF-06] Privacidad: Datos de clientes protegidos; exportaciones requieren permisos de
 Analista o Administrador.
 
 Mantenibilidad y Evolución:
 
-[RNF-10] Arquitectura: Monolito modular (capas dominio/aplicación/infra), API interna clara
+[RNF-7] Arquitectura: Monolito modular (capas dominio/aplicación/infra), API interna clara
 para evolucionar a servicios.
 
-[RNF-11] Pruebas: Cobertura mínima 60% en lógica de dominio (inventario, ventas), pruebas
-de integración básicas.
-
-[RNF-12] Observabilidad: Logs estructurados y métricas básicas (TPS, latencia) con endpoints
+[RNF-8] Observabilidad: Logs estructurados y métricas básicas (TPS, latencia) con endpoints
 de salud.
 
-[RNF-13] Documentación: Manual técnico (diagramas, decisiones clave) y manual de operación
-inicial (Fase 2 profundiza UI/Manual).
